@@ -1,0 +1,25 @@
+# Xcode
+build/
+DerivedData/
+*.moved-aside
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+xcuserdata/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# CocoaPods (por si se agrega en el futuro)
+Pods/
+
+# Firebase — nunca commitear credenciales
+GoogleService-Info.plist
+
+# macOS
+.DS_Store
